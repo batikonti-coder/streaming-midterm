@@ -1,0 +1,10 @@
+{
+  "name": "streaming-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Movie streaming service on MongoDB",
+  "dependencies": {
+    "@faker-js/faker": "10.6.0",
+    "mongodb": "8.0.0"
+  }
+}
